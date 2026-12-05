@@ -27,3 +27,4 @@ jobs:
           BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ADMIN_ID: ${{ secrets.ADMIN_ID }}
         run: python main.py
+  OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}

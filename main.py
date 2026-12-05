@@ -21,7 +21,7 @@ OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
 ai = AsyncOpenAI(api_key=OPENAI_API_KEY) if OPENAI_API_KEY else None
 
-MODEL = "gpt-6.2-luna"
+MODEL = "gpt-6-luna"
 
 INSTRUCTIONS = """
 تو آریا هستی، مدیر هوشمند پروژه ZOLA.
